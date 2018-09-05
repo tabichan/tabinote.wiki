@@ -1,2 +1,2 @@
-[[tel]]<br>
-[[memo]]<br>
+・[[tel]]<br>
+・[[memo]]<br>

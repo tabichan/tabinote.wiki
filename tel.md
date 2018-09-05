@@ -1,0 +1,1 @@
+*fujixeroxPass(2590)

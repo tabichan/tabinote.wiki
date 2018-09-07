@@ -1,2 +1,2 @@
-・[[VideoCenter]]
-・[[CBT]]
+・[[VideoCenter]]<br>
+・[[CBT]]<br>

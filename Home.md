@@ -1,3 +1,9 @@
-Welcome to the tabinote wiki!
+skill
+
+・リモート接続しなくてもドライブをのぞく！
+エクスプローラー窓から入力「\\10.xx.xx.xx\c$」
+
+
+
 
 

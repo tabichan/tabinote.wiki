@@ -1,5 +1,5 @@
 * [[skill]]<br>
-* [[php]]<br>
+* [[command]]<br>
 * [[web]]<br>
 
 

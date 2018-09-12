@@ -1,6 +1,6 @@
 * [[skill]]<br>
 * [[php]]<br>
-* [[cms]]<br>
+* [[web]]<br>
 
 
 
